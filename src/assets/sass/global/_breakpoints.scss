@@ -1,0 +1,25 @@
+@use "variables" as *;
+
+// ============================================
+// レスポンシブ mixin
+// 使い方:
+//   @include mq(md) { ... }
+//
+// $breakpoint-type が "sp" → min-width（モバイルファースト）
+// $breakpoint-type が "pc" → max-width（PCファースト）
+// ============================================
+@mixin mq($size) {
+  $bp: map-get($breakpoints, $size);
+
+  @if $bp == null {
+    @warn "breakpoint `#{$size}` は定義されていません。sm / md / lg / xl を使ってください。";
+  } @else if $breakpoint-type == "sp" {
+    @media screen and (min-width: #{$bp}) {
+      @content;
+    }
+  } @else {
+    @media screen and (max-width: #{$bp - 1px}) {
+      @content;
+    }
+  }
+}

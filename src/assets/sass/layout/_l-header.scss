@@ -1,0 +1,14 @@
+@use "../global" as *;
+
+.l-header {
+  width: 100%;
+  background-color: $color-bg;
+}
+
+.l-header__inner {
+  max-width: $container-width;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: $container-padding;
+  padding-left: $container-padding;
+}

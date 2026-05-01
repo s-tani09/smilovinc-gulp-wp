@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  @@include("./_partials/head.html", {
+    "title": "ページタイトル | サイト名",
+    "description": "ページの説明文（70〜120文字）",
+    "canonical": "https://example.com/"
+  })
+</head>
+<body>
+  @@include("./_partials/header.html")
+
+  <main class="l-main" role="main" id="main-content">
+
+    <section class="p-mv l-section" aria-labelledby="mv-heading">
+      <div class="l-container">
+        <h1 id="mv-heading" class="p-mv__title">メインビジュアルの見出し</h1>
+        <p class="p-mv__lead">キャッチコピーや説明文</p>
+        <a href="#contact" class="c-btn c-btn--primary">お問い合わせ</a>
+      </div>
+    </section>
+
+  </main>
+
+  @@include("./_partials/footer.html")
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>

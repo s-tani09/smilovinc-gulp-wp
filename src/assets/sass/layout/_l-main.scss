@@ -1,0 +1,23 @@
+@use "../global" as *;
+
+.l-main {
+  width: 100%;
+}
+
+.l-container {
+  max-width: $container-width;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: $container-padding;
+  padding-left: $container-padding;
+}
+
+.l-section {
+  padding-top: rem(60);
+  padding-bottom: rem(60);
+
+  @include mq(md) {
+    padding-top: rem(100);
+    padding-bottom: rem(100);
+  }
+}

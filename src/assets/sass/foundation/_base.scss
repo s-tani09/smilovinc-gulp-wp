@@ -1,0 +1,15 @@
+@use "../global" as *;
+
+// 画像のデフォルト設定
+img {
+  width: 100%;
+  height: auto;
+  vertical-align: bottom;
+}
+
+// フォーカス時のアウトライン（アクセシビリティ必須）
+// outline: none は絶対に書かない
+:focus-visible {
+  outline: 3px solid $color-accent;
+  outline-offset: 2px;
+}

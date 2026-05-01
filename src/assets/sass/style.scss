@@ -1,0 +1,26 @@
+// ============================================
+// style.scss — エントリーポイント
+// 各SCSSを @use / @forward で読み込む
+// 全ファイルの先頭に @use "../global" as *; を書くこと
+// ============================================
+
+// Global（変数・関数・mixin）
+@use "global" as *;
+
+// Foundation
+@use "foundation/reset";
+@use "foundation/base";
+
+// Layout
+@use "layout/l-header";
+@use "layout/l-footer";
+@use "layout/l-main";
+
+// Object — Component（共通UIパーツ）
+// @use "object/component/c-button";
+
+// Object — Project（ページ固有）
+// @use "object/project/p-mv";
+
+// Object — Utility
+@use "object/utility/u-visually-hidden";
